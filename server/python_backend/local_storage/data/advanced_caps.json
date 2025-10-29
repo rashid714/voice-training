@@ -1,0 +1,11 @@
+{
+  "voiceclone_cmd": false,
+  "docker": false,
+  "resemblyzer": false,
+  "torch": true,
+  "rvc_images_present": false,
+  "notes": [
+    "Resemblyzer (speaker embedding) not installed. run: pip install resemblyzer",
+    "VOICECLONE_CMD not set; use docker-compose.voiceclone.yml to run an RVC container"
+  ]
+}

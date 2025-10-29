@@ -1,0 +1,192 @@
+[
+  {
+    "id": "8289f86c-0933-4a83-969c-419b4b08bff2",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic clone test",
+    "input_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ\nالرَّحْمَٰنِ الرَّحِيمَ\nمَالِكِ يَوْمِ الدِّينِ\nإِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ\nاهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ\nصِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761618261357_model.mp3",
+    "created_at": "2025-10-28T10:24:19.762520Z",
+    "completed_at": "2025-10-28T10:24:49.646996Z"
+  },
+  {
+    "id": "6948f02a-9f57-4ddc-8c49-5be416c729d7",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic clone test",
+    "input_text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ\nبِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\nالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ\nالرَّحْمَٰنِ الرَّحِيمِ\nمَالِكِ يَوْمِ الدِّينِ\nإِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ\nاهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ\nصِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761617297901_model.mp3",
+    "created_at": "2025-10-28T10:08:16.033030Z",
+    "completed_at": "2025-10-28T10:08:49.220580Z"
+  },
+  {
+    "id": "88415a4a-2434-4e13-b5dc-a05654eaf4af",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "CLI CP Test",
+    "input_text": "This is a CLI copy test",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761594650683_synth.wav",
+    "created_at": "2025-10-28T03:50:42.771762Z",
+    "completed_at": "2025-10-28T03:50:50.988066Z"
+  },
+  {
+    "id": "e52a6ff4-f848-4eb2-bf11-e4fe434f1f6a",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Clone Debug Test 5",
+    "input_text": "This is a debug test 5",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761593371625_model.mp3",
+    "created_at": "2025-10-28T03:29:31.623073Z",
+    "completed_at": "2025-10-28T03:29:40.021863Z"
+  },
+  {
+    "id": "a5593da2-0d8e-4516-b806-29b5757ac171",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Clone Debug Test 4",
+    "input_text": "This is a debug test 4",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761593269900_model.mp3",
+    "created_at": "2025-10-28T03:27:49.898947Z",
+    "completed_at": "2025-10-28T03:27:57.708559Z"
+  },
+  {
+    "id": "611444a0-0993-4a28-ae01-ddd8b86c2caa",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Clone Debug Test 3",
+    "input_text": "This is a debug test 3",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761593211105_model.mp3",
+    "created_at": "2025-10-28T03:26:51.104171Z",
+    "completed_at": "2025-10-28T03:26:59.645562Z"
+  },
+  {
+    "id": "b79695ed-539c-499d-a7f8-df2cab27e4c7",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Clone Debug Test 2",
+    "input_text": "This is a debug test 2",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761593136129_model.mp3",
+    "created_at": "2025-10-28T03:25:36.128255Z",
+    "completed_at": "2025-10-28T03:25:44.692075Z"
+  },
+  {
+    "id": "b9cba608-d077-4ff3-a5ce-f97d6a67da02",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Clone Debug Test",
+    "input_text": "This is a debug test",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761593002197_model.mp3",
+    "created_at": "2025-10-28T03:23:22.195514Z",
+    "completed_at": "2025-10-28T03:23:31.015782Z"
+  },
+  {
+    "id": "110d11dc-c32f-4362-9c21-1890cd0144fc",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic Clone Test 4",
+    "input_text": "مرحبا هذا اختبار استنساخ الصوت مرة اخرى",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761592659419_model.mp3",
+    "created_at": "2025-10-28T03:17:39.417617Z",
+    "completed_at": "2025-10-28T03:17:48.100389Z"
+  },
+  {
+    "id": "d09c03e6-278a-431f-ab99-85916d5702d0",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic Clone Test 3",
+    "input_text": "مرحبا هذا اختبار استنساخ الصوت آخر",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761592601074_model.mp3",
+    "created_at": "2025-10-28T03:16:41.072368Z",
+    "completed_at": "2025-10-28T03:16:50.045375Z"
+  },
+  {
+    "id": "49a2717d-7be2-479e-97db-4bd1e22e09d1",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic Clone Test 2",
+    "input_text": "مرحبا هذا اختبار استنساخ الصوت مع مرجع",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761590563220_model.mp3",
+    "created_at": "2025-10-28T02:42:43.219208Z",
+    "completed_at": "2025-10-28T02:42:50.637169Z"
+  },
+  {
+    "id": "3b82e515-f7de-4625-8f7b-9784526ea9f5",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic Clone Test",
+    "input_text": "مرحبا هذا اختبار استنساخ الصوت",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761590468270_model.mp3",
+    "created_at": "2025-10-28T02:41:08.269167Z",
+    "completed_at": "2025-10-28T02:41:16.326140Z"
+  },
+  {
+    "id": "bef0334a-b7ab-4eb9-a751-7914c58046c0",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Headless Test",
+    "input_text": "This is a headless test of the synth pipeline.",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761590390478_synth.wav",
+    "created_at": "2025-10-28T02:39:40.081546Z",
+    "completed_at": "2025-10-28T02:39:50.752043Z"
+  },
+  {
+    "id": "8496316c-fe49-4fc8-a7df-41bf48b3fe36",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Arabic Test",
+    "input_text": "مرحبا هذا اختبار تحويل نص إلى كلام",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761589858682_model.mp3",
+    "created_at": "2025-10-28T02:30:58.680693Z",
+    "completed_at": "2025-10-28T02:31:06.851303Z"
+  },
+  {
+    "id": "085b732a-fc96-4e49-ab0f-61150a6ab7b7",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Ext Test",
+    "input_text": "Ext test for output extension.",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761588659522_synth.wav",
+    "created_at": "2025-10-28T02:10:51.104736Z",
+    "completed_at": "2025-10-28T02:10:59.783945Z"
+  },
+  {
+    "id": "edd71800-0e61-40bd-8763-dc9027e27c58",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Clone Demo (ref)",
+    "input_text": "This is a demo of cloning from reference audio",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761588450249_model",
+    "created_at": "2025-10-28T02:07:30.247191Z",
+    "completed_at": "2025-10-28T02:07:31.357613Z"
+  },
+  {
+    "id": "97c8467d-00a1-4c6c-b94c-813121a7348a",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Live Demo",
+    "input_text": "Hello from the live demo (placeholder)",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761588301047_synth.wav",
+    "created_at": "2025-10-28T02:04:52.461784Z",
+    "completed_at": "2025-10-28T02:05:01.264686Z"
+  },
+  {
+    "id": "67ea9f88-0366-49aa-b089-beaffc461ab1",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "Headless Test",
+    "input_text": "This is a headless test of the synth pipeline.",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761551129286_synth.wav",
+    "created_at": "2025-10-27T15:45:20.913038Z",
+    "completed_at": "2025-10-27T15:45:29.560263Z"
+  },
+  {
+    "id": "2eb42d80-d2b6-4304-81d1-77adec14521b",
+    "voice_profile_id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "title": "QuickTest",
+    "input_text": "Hello from the local test",
+    "status": "completed",
+    "output_url": "/local_storage/synthesized-audio/1761541374063_model.mp3",
+    "created_at": "2025-10-27T13:02:54.055219Z",
+    "completed_at": "2025-10-27T13:02:54.431470Z"
+  }
+]

@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  voiceclone:
+    # NOTE: Replace the image below with a dedicated RVC / inference server image
+    # that you prefer. This file is a template only.
+    image: "rvc-inference:latest"
+    container_name: voiceclone_runtime
+    restart: unless-stopped
+    # Mount the app's local_storage so the runtime can read reference audio and write outputs.
+    volumes:
+      - ./local_storage:/workspace/local_storage
+    # Expose whatever port your runtime listens on (example: 5002)
+    ports:
+      - "5002:5002"
+    environment:
+      # Example envs your runtime may require. Set them in a .env file or in your environment.
+      - MODEL_PATH=/models
+    # If your runtime requires GPUs you can set runtime: nvidia and device requests.
+    # For Docker Desktop on macOS without GPU, software-only inference will be used.
+    # Example (uncomment for NVIDIA):
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]

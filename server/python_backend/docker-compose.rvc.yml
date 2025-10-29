@@ -1,0 +1,20 @@
+version: '3.8'
+services:
+  rvc_runtime:
+    # Image is configurable via environment variable `RVC_IMAGE`. If not set, change the default below.
+    image: "${RVC_IMAGE:-rvc-inference:latest}"
+    container_name: rvc_runtime
+    restart: unless-stopped
+    volumes:
+      - ./local_storage:/workspace/local_storage
+      - ./models:/workspace/models
+    ports:
+      - "5002:5002"
+    environment:
+      # Pass through any runtime envs here or via a .env file
+      - PYTHONUNBUFFERED=1
+    healthcheck:
+      test: ["CMD-SHELL", "[ -f /workspace/ready.txt ] || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

@@ -1,0 +1,1306 @@
+[
+  {
+    "time": "2025-10-28T10:24:47.809145Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.805515Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:24:47.803838Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.802194Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.800601Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.798945Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.796916Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.794707Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.791813Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.789181Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.787500Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.783694Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.781320Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.778603Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.776957Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.773998Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:24:47.771423Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.768589Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.765831Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.764325Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.762860Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.761052Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.759099Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.757393Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.755617Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.751536Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.748709Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.744329Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.740693Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.737783Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:24:47.736417Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.735102Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.733803Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.732445Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.731206Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.730048Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.728910Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:24:47.727696Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.726516Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.724095Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.722244Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.719630Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:47.718076Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:24:47.698747Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761618261357_model"
+  },
+  {
+    "time": "2025-10-28T10:24:35.682701Z",
+    "method": "language_not_supported",
+    "requested": "ar",
+    "available": [
+      "pt-br",
+      "fr-fr",
+      "en"
+    ]
+  },
+  {
+    "time": "2025-10-28T10:24:35.680477Z",
+    "method": "default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:08:47.573696Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.571674Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:08:47.570628Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.569540Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.568642Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.567765Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.566879Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.565940Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.565081Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.564158Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.563283Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.561574Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.560726Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.559026Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.558173Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.556318Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:08:47.555397Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.554542Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.552407Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.551545Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.550566Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.549728Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.548645Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.547649Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.546431Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.536274Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.535236Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.529758Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.528420Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.525491Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T10:08:47.524367Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.523403Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.522377Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.521429Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.520522Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.519457Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.517631Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T10:08:47.514604Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.513296Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.511039Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.508990Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.506423Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:47.504911Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T10:08:47.480040Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761617297901_model"
+  },
+  {
+    "time": "2025-10-28T10:08:37.049449Z",
+    "method": "default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T03:50:50.682135Z",
+    "method": "main_try_local_call",
+    "error": "synthesize_text_to_file() got an unexpected keyword argument 'speaker'"
+  },
+  {
+    "time": "2025-10-28T03:50:50.680860Z",
+    "method": "main_try_local_call",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:50:42.795836Z",
+    "method": "main_try_local_call",
+    "error": "synthesize_clone_to_file() got an unexpected keyword argument 'speaker_wav_path'"
+  },
+  {
+    "time": "2025-10-28T03:50:42.795151Z",
+    "method": "main_try_local_call",
+    "error": "synthesize_clone_to_file() got an unexpected keyword argument 'speaker_wav'"
+  },
+  {
+    "time": "2025-10-28T03:50:42.794362Z",
+    "method": "main_try_local_call",
+    "error": "VOICECLONE_CMD failed (rc=1); see log: /Users/mohammedrashid/Downloads/project 18/local_storage/data/voiceclone-logs/20251028T035042Z-1761594642774_model.log"
+  },
+  {
+    "time": "2025-10-28T03:50:42.792784Z",
+    "method": "VOICECLONE_CMD",
+    "cmd": "/bin/cp /Users/mohammedrashid/Downloads/project 18/local_storage/audio-samples/1761594642773_test_ref_cli_cp.wav /Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761594642774_model",
+    "returncode": 1,
+    "log": "/Users/mohammedrashid/Downloads/project 18/local_storage/data/voiceclone-logs/20251028T035042Z-1761594642774_model.log",
+    "stdout": "",
+    "stderr": "cp: 18/local_storage/synthesized-audio/1761594642774_model: Not a directory\n"
+  },
+  {
+    "time": "2025-10-28T03:29:39.492757Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.491767Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T03:29:39.491132Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.490518Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.489906Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.489275Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.488678Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.488037Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.487128Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.486496Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.485805Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.484708Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.483815Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.482658Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.481797Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.480757Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T03:29:39.480201Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.479639Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.479072Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.478417Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.476119Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.475372Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.469535Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.468504Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.467843Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.466092Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.464946Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.463979Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.463329Z",
+    "method": "retry_failed",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.462274Z",
+    "method": "retry_with_default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T03:29:39.461733Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.461258Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.460773Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.460278Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.459812Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.459335Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.458877Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:29:39.458393Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.457923Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.457238Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.456764Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.455949Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.455338Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:29:39.448380Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593371625_model"
+  },
+  {
+    "time": "2025-10-28T03:29:39.367854Z",
+    "method": "default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T03:27:57.544629Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.544179Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.543751Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.543248Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.542772Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.542305Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.541832Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.541344Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.540850Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.540014Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.539407Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.538543Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.538155Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.537744Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.537329Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.536894Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.536358Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.535719Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.534938Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.534188Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.533802Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.533079Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.532689Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.532135Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.531826Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.531529Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.531255Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.530970Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.530697Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.530422Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.530152Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:27:57.529864Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.529586Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.529100Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.528808Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.528024Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.527638Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:27:57.520350Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "speaker",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593269900_model"
+  },
+  {
+    "time": "2025-10-28T03:27:57.441839Z",
+    "method": "default_speaker",
+    "speaker": "female-en-5"
+  },
+  {
+    "time": "2025-10-28T03:26:59.261237Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.260975Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.260588Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.260378Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.260134Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.259836Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.259663Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.259479Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.259283Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.259101Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.258930Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.258737Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.258522Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-lingual but no `language` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.258254Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.257894Z",
+    "method": "tts_to_file_exception",
+    "error": "Model is multi-speaker but no `speaker` is provided."
+  },
+  {
+    "time": "2025-10-28T03:26:59.256813Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  },
+  {
+    "time": "2025-10-28T03:26:59.256465Z",
+    "method": "tts_to_file_exception",
+    "error": " [!] Looks like you use a multi-lingual model. Language ar is not in the available languages: dict_keys(['en', 'fr-fr', 'pt-br'])."
+  },
+  {
+    "time": "2025-10-28T03:26:59.250176Z",
+    "method": "tts_to_file_attempt",
+    "kwargs": [
+      "speaker_wav",
+      "language"
+    ],
+    "dest": "/Users/mohammedrashid/Downloads/project 18/local_storage/synthesized-audio/1761593211105_model"
+  }
+]

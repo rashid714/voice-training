@@ -1,0 +1,18 @@
+[
+  {
+    "id": "f15ed9f9-afe2-4def-8144-5bf551b3fc6e",
+    "name": "TestProfile",
+    "description": "created-by-automation",
+    "sample_count": 0,
+    "created_at": "2025-10-27T13:02:39.747999Z",
+    "updated_at": "2025-10-27T13:02:39.748012Z"
+  },
+  {
+    "id": "1761567209006",
+    "name": "4",
+    "description": "",
+    "sample_count": 2,
+    "created_at": "2025-10-27T12:13:29.006Z",
+    "updated_at": "2025-10-27T12:14:08.733Z"
+  }
+]
